@@ -17,3 +17,19 @@ mvn clean compile
 ```bash
 mvn test
 ```
+
+## Challenges
+
+Each solution folder has a `README.md` describing the task. The statements are paraphrased from the published challenge texts.
+
+| Level | Challenge | Folder |
+| --- | --- | --- |
+| 1 | I Love Lance & Janice | [janice](src/main/java/com/google/foobar/janice) |
+| 2 | Bunny Prisoner Locating | [bunny](src/main/java/com/google/foobar/bunny) |
+| 2 | Elevator Maintenance | [elevator](src/main/java/com/google/foobar/elevator) |
+| 3 | Find the Access Codes | [locks](src/main/java/com/google/foobar/locks) |
+| 3 | Prepare the Bunnies' Escape | [escape](src/main/java/com/google/foobar/escape) |
+| 3 | Doomsday Fuel | [fuel](src/main/java/com/google/foobar/fuel) |
+| 4 | Escape Pods | [flow](src/main/java/com/google/foobar/flow) |
+| 4 | Free the Bunny Prisoners | [cells](src/main/java/com/google/foobar/cells) |
+| 5 | Dodge the Lasers! | [lasers](src/main/java/com/google/foobar/lasers) |
