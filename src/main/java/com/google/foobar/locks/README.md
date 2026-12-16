@@ -21,8 +21,3 @@ Write `solution(l)` that takes a list of positive integers and counts the lucky 
 ## Solution
 
 Three nested loops over `i < j < k`. The innermost loop runs only when `l[j]` is divisible by `l[i]`. This is O(n³) in the worst case; counting, for each middle element, the divisors before it and the multiples after it would give O(n²).
-
-## Sources
-
-Paraphrased from the published statement in
-[DainisGorbunovs/foobar](https://github.com/DainisGorbunovs/foobar/tree/master/tasks/find_the_access_codes).

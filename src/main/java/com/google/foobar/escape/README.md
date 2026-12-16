@@ -18,8 +18,3 @@ The second map needs a wall removed to reach 11. The tests also include a 2×2 g
 ## Solution
 
 Breadth-first search over states `(row, column, wallBroken)`. Entering a wall cell is allowed only if no wall has been broken yet, and it flips the flag. The first time the exit is reached, the number of BFS levels gives the answer.
-
-## Sources
-
-Paraphrased from the published statement in
-[leander-dsouza/Google_Foobar_2020](https://github.com/leander-dsouza/Google_Foobar_2020/tree/master/Level%203/prepare-the-bunnies-escape).

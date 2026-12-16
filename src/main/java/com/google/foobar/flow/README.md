@@ -24,8 +24,3 @@ In the first example rooms 0 and 1 are entrances, rooms 2 and 3 are intermediate
 ## Solution
 
 A maximum-flow problem with several sources and sinks. The code adds a super-source connected to every entrance and a super-sink fed by every exit, then runs Ford-Fulkerson with breadth-first path search (Edmonds-Karp) on an adjacency matrix.
-
-## Sources
-
-Paraphrased from the published statement in
-[DainisGorbunovs/foobar](https://github.com/DainisGorbunovs/foobar/tree/master/tasks/escape_pods).

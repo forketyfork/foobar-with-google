@@ -25,8 +25,3 @@ No more keys are issued than this scheme needs. Write `solution(num_buns, num_re
 There is one key for every group of `num_required - 1` bunnies: that key is given to everyone outside the group. So each key is held by exactly `num_buns - num_required + 1` bunnies, and the groups of holders are all the combinations of that size. The code enumerates these combinations in lexicographic order with an emulated set of nested loops, assigning key `0, 1, 2, ...` to each combination in turn.
 
 The test for this task only prints the result for `(5, 3)`; it does not assert the expected output.
-
-## Sources
-
-Paraphrased from the published statement in
-[leander-dsouza/Google_Foobar_2020](https://github.com/leander-dsouza/Google_Foobar_2020/tree/master/Level%204/free-the-bunny-prisoners).

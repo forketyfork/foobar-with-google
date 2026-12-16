@@ -20,8 +20,3 @@ The original statement asks for `answer(l)`; the newer stubs use `solution(l)`. 
 ## Solution
 
 Parses each version into three optional integers and sorts with a comparator. A missing part sorts before a present one, which gives the "fewer parts first" rule.
-
-## Sources
-
-Paraphrased from the published statement in
-[DainisGorbunovs/foobar](https://github.com/DainisGorbunovs/foobar/tree/master/tasks/elevator_maintenance).

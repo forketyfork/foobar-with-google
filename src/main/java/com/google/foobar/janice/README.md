@@ -19,9 +19,3 @@ The cipher (Atbash) replaces every lowercase letter `a..z` with its mirror in `z
 ## Solution
 
 Maps each lowercase character `c` to `'z' - (c - 'a')` in one pass. The solution also returns `null` for `null` input (covered by its tests).
-
-## Sources
-
-The task text is paraphrased from the published statement:
-[leander-dsouza/Google_Foobar_2020](https://github.com/leander-dsouza/Google_Foobar_2020/tree/master/Level%201/i-love-lance-janice),
-also summarised in [this Towards Data Science walkthrough](https://towardsdatascience.com/google-foobar-challenge-level-1-3487bb252780/).

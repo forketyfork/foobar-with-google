@@ -25,8 +25,3 @@ Write `solution(x, y)` that returns the ID of the prisoner at `(x, y)`. Both `x`
 ## Solution
 
 Closed formula. The cell `(x, 1)` on the bottom row has ID `1 + x(x-1)/2`. Moving up from there adds one more per step along the diagonal, which gives a sum of the form `x(x-1)/2 + xy + y(y-1)/2 - y + 1`. The code uses `long` arithmetic, which is enough for the input range.
-
-## Sources
-
-Paraphrased from the published statement in
-[leander-dsouza/Google_Foobar_2020](https://github.com/leander-dsouza/Google_Foobar_2020/tree/master/Level%202/bunny-prisoner-locating).

@@ -20,7 +20,7 @@ mvn test
 
 ## Challenges
 
-Each solution folder has a `README.md` describing the task. The statements are paraphrased from write-ups published by other people; each README links its source.
+Each solution folder has a `README.md` describing the task. The statements are paraphrased from the published challenge texts.
 
 | Level | Challenge | Folder |
 | --- | --- | --- |

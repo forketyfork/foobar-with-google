@@ -24,9 +24,3 @@ A second example: `[[0,2,1,0,0],[0,0,0,3,4],[0,0,0,0,0],[0,0,0,0,0],[0,0,0,0,0]]
 ## Solution
 
 An absorbing Markov chain. With `Q` the transient-to-transient matrix and `R` the transient-to-absorbing matrix, the absorption probabilities are the first row of `(I - Q)^-1 * R`. The code does this with exact rational arithmetic (a `Rational` helper backed by `BigInteger`), then scales to a common denominator. Extra tests cover the degenerate cases: an empty matrix, a single state, and a start state that is already terminal.
-
-## Sources
-
-Paraphrased from the published statement in
-[DainisGorbunovs/foobar](https://github.com/DainisGorbunovs/foobar/tree/master/tasks/doomsday_fuel).
-Background: [Absorbing Markov chain](https://en.wikipedia.org/wiki/Absorbing_Markov_chain).
